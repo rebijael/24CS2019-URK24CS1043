@@ -9,3 +9,4 @@ Git operations: push, commit, pull
 ##Feature update
 - Created and switched to the `feature-update` branch using `git switch -c feature-update`.
 - Added this feature update section to document additional changes after the initial commit
+
